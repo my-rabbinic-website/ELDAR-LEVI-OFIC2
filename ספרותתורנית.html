@@ -11,8 +11,8 @@
 
     <!-- SEO Meta Tags -->
     <title>פסקי דין ומאמרים הלכתיים | הרב אלדר לוי - דיין וטוען רבני מומחה</title>
-    <meta name="description" content="מאגר פסקי דין, מחקרי הלכה ומאמרים תורניים מעמיקים בדיני ממונות, דיני משפחה, כתובה ובוררות עסקית מאת הרב אלדר לוי, דיין וטוען רבני מוסמך (רישיון 2123).">
-    <meta name="keywords" content="פסקי דין רבניים, מאמרים תורניים, מחקרי הלכה, בוררות הלכתית, דיני ממונות, טוען רבני מומלץ, הרב אלדר לוי, משפט עברי, חלוקת רכוש בהלכה, תביעת כתובה, עיקול נכסים בהלכה, בית דין רבני">
+    <meta name="description" content="מאגר פסקי דין, מחקרי הלכה ומאמרים תורניים מהייחודים שנכתבו בארץ, העוסקים בין היתר בדיני ממונות, דיני משפחה, כתובה, ירושה, יוחסין, נזיקין, מקח וממכר ובוררות עסקית מאת הרב אלדר לוי, דיין וטוען רבני מוסמך (רישיון 2123).">
+    <meta name="keywords" content="פסקי דין רבניים, מאמרים תורניים, מחקרי הלכה, בוררות הלכתית, דיני ממונות, טוען רבני מומלץ, הרב אלדר לוי, משפט עברי, חלוקת רכוש בהלכה, תביעת כתובה, עיקול נכסים בהלכה, דיני קניינים, בירור יוחסין, נזקי שכנים, זכויות יוצרים, תניית בוררות, חוק הבוררות, פירוק שותפות, היזק שאינו ניכר, ליקויי בנייה, מום במקח">
     <meta name="author" content="הרב אלדר לוי">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
@@ -40,8 +40,8 @@
     <meta name="twitter:description" content="מאגר כתיבה תורנית והלכתית מובילה בתחום דיני המשפחה והממונות בישראל.">
     <meta name="twitter:image" content="https://d3m9l0v76dty0.cloudfront.net/system/photos/13378495/original/f841551a59461566707d664b140229a0.jpg">
 
-    <!-- Schema.org JSON-LD Structured Data -->
-    <script type="application/ld+json">
+    <!-- Schema.org JSON-LD Structured Data (יעודכן אוטומטית עם כל כרטיסייה) -->
+    <script id="dynamic-schema" type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
@@ -56,20 +56,8 @@
           "publisher": { "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/#legalservice" },
           "mainEntity": {
             "@type": "ItemList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "url": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/עיקולנכסים",
-                "name": "האם רשאים בית הדין להזדקק לתעדוף אופן העיקול בין מניעת הפסד למניעת טרחה"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "url": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/כתובהא",
-                "name": "תביעת הכתובה: מתי האישה זכאית ומתי לא?"
-              }
-            ]
+            "@id": "https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ספרותתורנית.html#articles-list",
+            "itemListElement": []
           }
         },
         {
@@ -90,7 +78,7 @@
               "recognizedBy": { "@type": "Organization", "name": "הרבנות הראשית לישראל" }
             }
           ],
-          "knowsAbout": ["דיני משפחה", "דיני ממונות", "בוררות הלכתית", "משפט עברי", "הלכות כתובה", "צוואות וירושות"]
+          "knowsAbout": ["דיני משפחה", "דיני ממונות", "בוררות הלכתית", "משפט עברי", "הלכות כתובה", "צוואות וירושות", "בירור יוחסין", "נזקי שכנים", "מקח וממכר"]
         },
         {
           "@type": "LegalService",
@@ -227,6 +215,21 @@
             font-family: 'Heebo', sans-serif;
         }
 
+        .hero-title {
+            font-size: clamp(1.75rem, 4.2vw, 3.15rem);
+            line-height: 1.2;
+        }
+
+        .section-title {
+            font-size: clamp(1.5rem, 3vw, 2.35rem);
+            line-height: 1.25;
+        }
+
+        .card-title {
+            font-size: clamp(1.08rem, 1.45vw, 1.28rem);
+            line-height: 1.38;
+        }
+
         .gold-text-shine {
             background: linear-gradient(120deg, #b89222 0%, #f8eab8 35%, #d4af37 65%, #9a7818 100%);
             -webkit-background-clip: text;
@@ -254,9 +257,9 @@
         .ambient-glow {
             background-color: #050505;
             background-image:
-                radial-gradient(ellipse 70% 42% at 50% 0%, rgba(212, 175, 55, 0.12), transparent 72%),
-                radial-gradient(circle at 88% 28%, rgba(212, 175, 55, 0.05), transparent 45%),
-                radial-gradient(circle at 12% 78%, rgba(212, 175, 55, 0.05), transparent 45%);
+                radial-gradient(ellipse 75% 45% at 50% 0%, rgba(212, 175, 55, 0.12), transparent 72%),
+                radial-gradient(circle at 90% 25%, rgba(212, 175, 55, 0.05), transparent 45%),
+                radial-gradient(circle at 10% 80%, rgba(212, 175, 55, 0.05), transparent 45%);
         }
 
         .article-card {
@@ -281,7 +284,6 @@
             box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25);
         }
 
-        /* Scrollbar */
         ::-webkit-scrollbar { width: 7px; height: 7px; }
         ::-webkit-scrollbar-track { background: #050505; }
         ::-webkit-scrollbar-thumb { background: linear-gradient(to bottom, #8f7116, #d4af37); border-radius: 999px; }
@@ -317,7 +319,6 @@
     <!-- Header -->
     <header id="header" class="sticky top-0 w-full z-50 bg-obsidian/90 backdrop-blur-xl border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-3">
-            <!-- Brand Identity -->
             <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/" class="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
                 <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden border border-gold/40 bg-obsidian-card group-hover:border-gold transition-colors shrink-0">
                     <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/&size=256" alt="לוגו הרב אלדר לוי" class="w-full h-full object-cover">
@@ -328,7 +329,6 @@
                 </div>
             </a>
 
-            <!-- Desktop Navigation -->
             <nav class="hidden xl:flex items-center gap-6" aria-label="ניווט ראשי">
                 <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/בסיעתאדשמיא" class="text-sm font-semibold text-white/75 hover:text-gold transition-colors">דיני משפחה</a>
                 <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/" class="text-sm font-semibold text-white/75 hover:text-gold transition-colors">בוררות עסקית</a>
@@ -338,13 +338,12 @@
                 <a href="#faq" class="text-sm font-semibold text-white/75 hover:text-gold transition-colors">שאלות נפוצות</a>
             </nav>
 
-            <!-- Action Buttons -->
             <div class="flex items-center gap-2 shrink-0">
-                <a href="tel:0528219928" class="hidden sm:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-gold bg-white/[0.04] hover:bg-gold/10 border border-gold/30 px-3.5 py-2 rounded-full transition-colors" dir="ltr">
+                <a href="tel:0528219928" class="hidden sm:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-gold bg-white/[0.04] hover:bg-gold/10 border border-gold/30 px-3.5 py-2 rounded-full transition-colors min-h-[40px]" dir="ltr">
                     <i class="fas fa-phone-alt text-xs"></i>
                     <span>052-8219928</span>
                 </a>
-                <a href="#contact" class="hidden md:inline-flex items-center gap-2 gold-btn text-xs sm:text-sm font-extrabold px-4 sm:px-5 py-2.5 rounded-full transition-all">
+                <a href="#contact" class="hidden md:inline-flex items-center gap-2 gold-btn text-xs sm:text-sm font-extrabold px-4 sm:px-5 py-2.5 rounded-full transition-all min-h-[40px]">
                     <span>פנייה לייעוץ</span>
                 </a>
                 <button id="mobileMenuBtn" type="button" aria-label="פתיחת תפריט ניווט" aria-expanded="false" class="xl:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-gold/30 bg-white/[0.04] text-gold flex items-center justify-center hover:bg-gold/10 transition-colors">
@@ -369,7 +368,7 @@
             </button>
         </div>
 
-        <nav class="flex flex-col gap-3 sm:gap-4 my-auto text-center max-w-md w-full mx-auto" aria-label="ניווט מובייל">
+        <nav class="flex flex-col gap-2.5 sm:gap-3.5 my-auto text-center max-w-md w-full mx-auto" aria-label="ניווט מובייל">
             <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/בסיעתאדשמיא" class="mobile-link py-2.5 text-base sm:text-lg font-bold text-white/85 hover:text-gold transition-colors">דיני משפחה</a>
             <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/" class="mobile-link py-2.5 text-base sm:text-lg font-bold text-white/85 hover:text-gold transition-colors">בוררות עסקית</a>
             <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/הסכמים-צוואות" class="mobile-link py-2.5 text-base sm:text-lg font-bold text-white/85 hover:text-gold transition-colors">הסכמים וצוואות</a>
@@ -407,7 +406,7 @@
                         <span>משפט עברי • פסיקה רבנית • דיני ממונות ומשפחה</span>
                     </div>
 
-                    <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-[1.22] mb-3 sm:mb-4">
+                    <h1 class="hero-title font-black text-white mb-3 sm:mb-4">
                         פסקי דין, מחקרים ו<span class="gold-text-shine">מאמרים הלכתיים</span>
                     </h1>
 
@@ -417,7 +416,7 @@
                         <span class="h-px w-10 sm:w-14 bg-gradient-to-r from-gold/60 to-transparent"></span>
                     </div>
 
-                    <p class="text-white/75 text-sm sm:text-base lg:text-lg leading-relaxed px-1">
+                    <p class="text-white/75 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl mx-auto">
                         ספריית עיון מקצועית המרכזת ניתוחי פסקי דין, סוגיות עומק בשולחן ערוך ומאמרים מעשיים מאת
                         <strong class="text-white font-bold">הרב אלדר לוי</strong> – דיין וטוען רבני מוסמך (רישיון 2123).
                     </p>
@@ -425,7 +424,6 @@
 
                 <!-- Search & Filter Bar -->
                 <div class="luxury-surface rounded-2xl p-4 sm:p-6 lg:p-7 max-w-5xl mx-auto mb-10 sm:mb-12" data-aos="fade-up" data-aos-delay="80">
-                    <!-- Search Input -->
                     <div class="relative mb-4 sm:mb-5">
                         <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 sm:pr-4 text-gold pointer-events-none">
                             <i class="fas fa-magnifying-glass text-sm sm:text-base"></i>
@@ -434,8 +432,8 @@
                             type="text"
                             id="searchInput"
                             aria-label="חיפוש במאמרים ופסקי דין"
-                            placeholder="חפש לפי נושא, מושג הלכתי או מילת מפתח (כתובה, עיקול, שותפות)..."
-                            class="w-full bg-obsidian-elevated border border-white/15 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl pr-10 sm:pr-11 pl-10 sm:pl-11 py-3 sm:py-3.5 text-sm sm:text-base text-white placeholder-white/40 focus:outline-none transition-all"
+                            placeholder="חפש לפי נושא, מושג הלכתי או מילת מפתח (כתובה, עיקול, שותפות, ירושה, בוררות, היזק)..."
+                            class="w-full bg-obsidian-elevated border border-white/15 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl pr-10 sm:pr-11 pl-10 sm:pl-11 py-3 sm:py-3.5 text-sm sm:text-base text-white placeholder-white/40 focus:outline-none transition-all min-h-[44px]"
                         >
                         <button
                             type="button"
@@ -447,23 +445,21 @@
                         </button>
                     </div>
 
-                    <!-- Category Filter Pills (גלגול חלק במובייל ופריסה מרווחת בדסקטופ) -->
-                    <div class="flex sm:flex-wrap items-center sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0" role="group" aria-label="סינון לפי נושא">
-                        <button type="button" class="filter-btn active shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="all">הכל</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="פירוק שותפות">פירוק שותפות</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="תביעת כתובה">תביעת כתובה</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="דיני ירושה">דיני ירושה</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="בירור יוחסין">בירור יוחסין</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="איזון נכסים">איזון נכסים</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="זכויות יוצרים">זכויות יוצרים</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="נזקי שכנים">נזקי שכנים</button>
-                        <button type="button" class="filter-btn shrink-0 min-h-[38px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="מקח וממכר">מקח וממכר</button>
+                    <div id="categoryFilters" class="flex sm:flex-wrap items-center sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0" role="group" aria-label="סינון לפי נושא">
+                        <button type="button" class="filter-btn active shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="all">הכל</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="פירוק שותפות">פירוק שותפות</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="תביעת כתובה">תביעת כתובה</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="דיני ירושה">דיני ירושה</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="בירור יוחסין">בירור יוחסין</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="איזון נכסים">איזון נכסים</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="זכויות יוצרים">זכויות יוצרים</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="נזקי שכנים">נזקי שכנים</button>
+                        <button type="button" class="filter-btn shrink-0 min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold bg-white/[0.04] text-white/85 border border-white/10 hover:border-gold/50" data-filter="מקח וממכר">מקח וממכר</button>
                     </div>
 
-                    <!-- Results Status Bar -->
                     <div class="mt-4 pt-3.5 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-white/55">
                         <div>
-                            מוצגים <span id="resultsCount" class="text-gold font-extrabold">2</span> פריטים במאגר
+                            מוצגים <span id="resultsCount" class="text-gold font-extrabold">0</span> מתוך <span id="totalArticlesCount" class="text-white/80 font-bold">0</span> פריטים במאגר
                         </div>
                         <div id="activeFilterLabel" class="text-white/45">
                             קטגוריה: <span class="text-white/85 font-semibold">הכל</span>
@@ -471,417 +467,582 @@
                     </div>
                 </div>
 
-                <!-- Articles Grid -->
+                <!-- Articles Grid (16 מאמרים) -->
                 <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7">
 
-                    <!-- Article 1 -->
-                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="פירוק שותפות" data-aos="fade-up" data-aos-delay="100">
+                    <!-- מאמר 1: עיקול נכסים -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="פירוק שותפות" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="100">
                         <div>
                             <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
-                                <img
-                                    src="https://d3m9l0v76dty0.cloudfront.net/system/photos/13378495/original/f841551a59461566707d664b140229a0.jpg"
-                                    alt="מאמר בדין איזון אינטרסים בעיקול נכסים ופירוק שותפות"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                                    loading="lazy"
-                                    decoding="async"
-                                >
+                                <img src="https://d3m9l0v76dty0.cloudfront.net/system/photos/13378495/original/f841551a59461566707d664b140229a0.jpg" alt="מאמר בדין איזון אינטרסים בעיקול נכסים ופירוק שותפות" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
                                 <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
-                                <span class="absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">
-                                    פירוק שותפות
-                                </span>
-                                <span class="absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">
-                                    חושן משפט
-                                </span>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">פירוק שותפות</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">חושן משפט</span>
                             </div>
-
                             <div class="p-5 sm:p-6">
                                 <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
                                     <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
                                     <span>•</span>
                                     <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> קריאה מעמיקה</span>
                                 </div>
-
-                                <h2 class="text-lg sm:text-xl font-bold text-white leading-snug mb-2.5 group-hover:text-gold transition-colors">
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
                                     <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/עיקולנכסים" target="_blank" rel="noopener noreferrer">
                                         האם רשאים בית הדין להזדקק לתעדוף אופן העיקול בין מניעת הפסד למניעת טרחה
                                     </a>
                                 </h2>
-
                                 <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
                                     האם מוטל על בית הדין להזדקק לבקשת צד אחד לתיעדוף אופן עיקול נכסי הצד השני מכוח טענה שאינו ירצה לטרוח כאשר יבוא לגבות את חובו.
                                 </p>
                             </div>
                         </div>
-
                         <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/עיקולנכסים" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[36px]">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/עיקולנכסים" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
                                 <span>לקריאת המאמר המלא</span>
                                 <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
-
-                            <button
-                                type="button"
-                                data-share-url="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/עיקולנכסים"
-                                data-share-title="האם רשאים בית הדין להזדקק לתעדוף אופן העיקול בין מניעת הפסד למניעת טרחה"
-                                aria-label="העתק קישור למאמר"
-                                class="share-btn w-9 h-9 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0"
-                                title="העתק קישור למאמר"
-                            >
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
                                 <i class="fas fa-share-nodes text-xs"></i>
                             </button>
                         </div>
                     </article>
 
-                    <!-- Article 2 -->
-                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="תביעת כתובה" data-aos="fade-up" data-aos-delay="180">
+                    <!-- מאמר 2: תביעת כתובה -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="תביעת כתובה" data-section="אבן העזר" data-aos="fade-up" data-aos-delay="140">
                         <div>
                             <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
-                                <img
-                                    src="https://pics.paypal.com/00/p/MGY2NGEzZTEtOWQ5OC00NDgyLWFjMDctNWJjZmQyNDE1ZTFi/image_3.PNG"
-                                    alt="מאמר משפטי בנושא תביעת כתובה ועילות גירושין בבית הדין הרבני"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                                    loading="lazy"
-                                    decoding="async"
-                                >
+                                <img src="https://pics.paypal.com/00/p/MGY2NGEzZTEtOWQ5OC00NDgyLWFjMDctNWJjZmQyNDE1ZTFi/image_3.PNG" alt="מאמר משפטי בנושא תביעת כתובה ועילות גירושין בבית הדין הרבני" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
                                 <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
-                                <span class="absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">
-                                    תביעת כתובה
-                                </span>
-                                <span class="absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">
-                                    אבן העזר
-                                </span>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">תביעת כתובה</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">אבן העזר</span>
                             </div>
-
                             <div class="p-5 sm:p-6">
                                 <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
                                     <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
                                     <span>•</span>
                                     <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> מדריך הלכתי</span>
                                 </div>
-
-                                <h2 class="text-lg sm:text-xl font-bold text-white leading-snug mb-2.5 group-hover:text-gold transition-colors">
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
                                     <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/כתובהא" target="_blank" rel="noopener noreferrer">
                                         תביעת הכתובה: מתי האישה זכאית ומתי לא?
                                     </a>
                                 </h2>
-
                                 <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
                                     עילות כמו "מעשה כיעור" או "מורדת" יכולות לשנות את התמונה ההלכתית מקצה לקצה. מדריך מעשי לניהול תביעת כתובה בבית הדין הרבני.
                                 </p>
                             </div>
                         </div>
-
                         <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/כתובהא" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[36px]">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/כתובהא" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
                                 <span>לקריאת המאמר המלא</span>
                                 <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
-
-                            <button
-                                type="button"
-                                data-share-url="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/כתובהא"
-                                data-share-title="תביעת הכתובה: מתי האישה זכאית ומתי לא?"
-                                aria-label="העתק קישור למאמר"
-                                class="share-btn w-9 h-9 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0"
-                                title="העתק קישור למאמר"
-                            >
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
                                 <i class="fas fa-share-nodes text-xs"></i>
                             </button>
                         </div>
                     </article>
 
-
- <!-- מאמר 3: דיני קניינים, מתנה ומחילה -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="דיני ירושה" data-aos="fade-up" data-aos-delay="300">
+                    <!-- מאמר 3: דיני קניינים, מתנה ומחילה -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="דיני ירושה" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="180">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://pics.paypal.com/00/p/ZjI4ZGIwMzEtZDBlYy00ZDRhLWJmY2YtOGYzYjc4NGVlMTdm/image_3.PNG" alt="מאמר משפטי בנושא ביטול צו ירושה" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">דיני ירושה</span>
-                            </div> 
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">דיני קניינים, מתנה ומחילה</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">בירור מקיף ועמוק בגדרי כשרות המבקשת לחתום על ויתור זכויות בעיזבון, ניתוח פסיקת הגמרא, הרמב"ם והשולחן ערוך, יסוד הרשב"א בגדר "כמאן דליתא", חידוש הרשב"ץ בדין סממן שטות במקח ומתנה, ודין מתנה מחמת אונס</p>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">דיני ירושה</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">חושן משפט</span>
+                            </div>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> סוגיית עומק</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ירושה1" target="_blank" rel="noopener noreferrer">
+                                        דיני קניינים, מתנה ומחילה
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    בירור מקיף ועמוק בגדרי כשרות המבקשת לחתום על ויתור זכויות בעיזבון, ניתוח פסיקת הגמרא, הרמב"ם והשולחן ערוך, יסוד הרשב"א בגדר "כמאן דליתא", חידוש הרשב"ץ בדין סממן שטות במקח ומתנה, ודין מתנה מחמת אונס.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ירושה1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ירושה1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 4: בירור יוחסין -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="בירור יוחסין" data-aos="fade-up" data-aos-delay="100">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="בירור יוחסין" data-section="אבן העזר" data-aos="fade-up" data-aos-delay="100">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://mikispitzer.com/wp-content/uploads/2025/12/DSC9119-Edit-3-300x300.jpg" alt="כתב בקשה מפורט לביה''ד היושב בהרכב יוחסין" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">בירור יוחסין</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">בירור יוחסין</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">אבן העזר</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">דין נאמנות האם להכשיר את בניה לבוא בקהל. ואימתי אינה נאמנת</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">בכל מקום שבו מתעורר ספק או פקפוק בנוגע לכשרותו של וולד לבוא בקהל ישראל, כל שהאם ניצבת לפנינו ומזהה את האב, ועל ידי אמירתה זו נמצא הוולד כשר – הרי שניתנה לה נאמנות גמורה מן התורה.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> בירור הלכתי</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/יוחסיןא" target="_blank" rel="noopener noreferrer">
+                                        דין נאמנות האם להכשיר את בניה לבוא בקהל. ואימתי אינה נאמנת
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    בכל מקום שבו מתעורר ספק או פקפוק בנוגע לכשרותו של וולד לבוא בקהל ישראל, כל שהאם ניצבת לפנינו ומזהה את האב, ועל ידי אמירתה זו נמצא הוולד כשר – הרי שניתנה לה נאמנות גמורה מן התורה.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/יוחסיןא" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/יוחסיןא" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 5: איזון נכסים -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="איזון נכסים" data-aos="fade-up" data-aos-delay="200">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="איזון נכסים" data-section="דיני משפחה" data-aos="fade-up" data-aos-delay="140">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://www.mleibowitz.co.il/wp-content/uploads/2019/12/Depositphotos_26276163_l-2015.b197b0.webp" alt="מאמר בנושא איזון נכסים" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">איזון נכסים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">איזון נכסים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">דיני משפחה</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">חלוקת זכויות על ידי איזון: כיצד?</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">האם חוק יחסי ממון כולל בתוכו גם 'כושר השתכרות'? במאמר זה אנו נכנסים לעובי הקורה לאור פסיקות בתי הדין.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> ניתוח פסיקה</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/מאמראיזון" target="_blank" rel="noopener noreferrer">
+                                        חלוקת זכויות על ידי איזון: כיצד?
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    האם חוק יחסי ממון כולל בתוכו גם 'כושר השתכרות'? במאמר זה אנו נכנסים לעובי הקורה לאור פסיקות בתי הדין.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/מאמראיזון" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/מאמראיזון" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
-                    
-                    <!-- מאמר 6: נזקי שכנים-הרחקת הגורם המזיק -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="איזון נכסים" data-aos="fade-up" data-aos-delay="200">
+
+                    <!-- מאמר 6: נזקי שכנים - הרחקת הגורם המזיק -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="נזקי שכנים" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="180">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://images.openai.com/static-rsc-4/0WISGtGTMEmvOLV18LWom7OxE5h8Z7jrCE13uq1Sna_Ih5TNOLiI3miYbKmZg0YERmnm9RuGOBHH_nq7ZfcDbLzHS9rQWi8BSBa5eezWSFtgayC1AbgvXRooCDVyD73PgLbOJsiJ7V9VhEYd7oiGAf0P12qpeFIUkr-RcuUXbfKAjqIxD2xg7U_ZrXbn_rRX?purpose=fullsize" alt="פסק דין בנושא נזקי שכנים" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">נזקי שכנים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">נזקי שכנים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">חושן משפט</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">האם יישנו חיוב על המזיק להרחיק את היזיקו גם כשאין להיזק כעת?</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">כל שהחפץ אשר סומך השכן לחצר חברו אינו חפץ שעשויים להשתמש בו ועל ידי כך להזיק בראייתו לשכנו, אין איסור בהוצאתו.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> פסק דין</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים2-הרקחות" target="_blank" rel="noopener noreferrer">
+                                        האם יישנו חיוב על המזיק להרחיק את היזיקו גם כשאין להיזק כעת?
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    כל שהחפץ אשר סומך השכן לחצר חברו אינו חפץ שעשויים להשתמש בו ועל ידי כך להזיק בראייתו לשכנו, אין איסור בהוצאתו.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים2-הרקחות" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים2-הרקחות" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 7: אומנות חבירו וזכויות יוצרים -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="זכויות יוצרים" data-aos="fade-up" data-aos-delay="300">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="זכויות יוצרים" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="100">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://www.mleibowitz.co.il/wp-content/uploads/2019/12/Depositphotos_26276163_l-2015.b197b0.webp" alt="זכויות יוצרים והדפסת חולצות" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">זכויות יוצרים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">זכויות יוצרים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">חושן משפט</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">דין היורד לאומנות חבירו וזכויות יוצרים בהדפסת חולצות</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">כאשר אנו מיישמים עקרונות אלו על המקרה העובדתי שלפנינו, עולות שתי נקודות קריטיות המעקרות את טענת התובע.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> קניין ויוצרים</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/אומנותחבירו" target="_blank" rel="noopener noreferrer">
+                                        דין היורד לאומנות חבירו וזכויות יוצרים בהדפסת חולצות
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    כאשר אנו מיישמים עקרונות אלו על המקרה העובדתי שלפנינו, עולות שתי נקודות קריטיות המעקרות את טענת התובע.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/אומנותחבירו" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/אומנותחבירו" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 8: תניית בוררות -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="פירוק שותפות" data-aos="fade-up" data-aos-delay="100">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="פירוק שותפות" data-section="בוררות עסקית" data-aos="fade-up" data-aos-delay="140">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://pics.paypal.com/00/p/YWI0MTZjNTktNDEwNi00MzExLWE5MDUtNWUzNWU2YzhmNzc3/image_3.PNG" alt="תניית בוררות בחוזים מסחריים" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">ניהול סיכונים • חוזים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">פירוק שותפות</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">בוררות • חוזים</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">מדוע חובה להכניס תניית בוררות לכל חוזה מסחרי?</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">מניעת הסחבת של בתי המשפט מתחילה עוד בשלב כתיבת החוזה והכללת סעיף בוררות הלכתית.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> ניהול סיכונים</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תנייתבוררות" target="_blank" rel="noopener noreferrer">
+                                        מדוע חובה להכניס תניית בוררות לכל חוזה מסחרי?
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    מניעת הסחבת של בתי המשפט מתחילה עוד בשלב כתיבת החוזה והכללת סעיף בוררות הלכתית.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תנייתבוררות" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תנייתבוררות" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 9: חוק הבוררות -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="דיני ירושה" data-aos="fade-up" data-aos-delay="200">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="דיני ירושה" data-section="בוררות עסקית" data-aos="fade-up" data-aos-delay="180">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://yt3.ggpht.com/8KAVByqQGp0GyFQ56KpgFlWv7gwg8VB4OExsl594DTyV-zDtGyGYaDEfjAs9loWE3sFBU5oePA=s270-c-k-c0x00ffffff-no-rj" alt="חוק הבוררות ופסיקה הלכתית" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">מדריך • תוקף חוקי</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">דיני ירושה</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">תוקף חוקי</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">מאמר ייסודי | חוק הבוררות</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">בעלי עסקים רבים תוהים האם פסיקה לפי חושן משפט מחייבת חוקית. חוק הבוררות מעניק חופש לבחור בבורר מוסמך.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> מאמר ייסודי</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תוקפו" target="_blank" rel="noopener noreferrer">
+                                        מאמר ייסודי | חוק הבוררות
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    בעלי עסקים רבים תוהים האם פסיקה לפי חושן משפט מחייבת חוקית. חוק הבוררות מעניק חופש לבחור בבורר מוסמך.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תוקפו" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/תוקפו" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 10: פירוק שותפות (גוד או אגוד) -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="פירוק שותפות" data-aos="fade-up" data-aos-delay="300">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="פירוק שותפות" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="100">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://m.media-amazon.com/images/I/61BDX40+TvL._AC_SX466_.jpg" alt="פירוק שותפות עסקית לפי ההלכה" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">הלכה ומסחר • שותפויות</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">פירוק שותפות</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">הלכה ומסחר</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">מאמר מורחב | פירוק שותפות עסקית</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">כיצד מתייחס המשפט העברי לסכסוכים ופירוק של שותפויות? מנגנוני חלוקה שווה ("גוד או אגוד").</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> מאמר מורחב</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/גוד" target="_blank" rel="noopener noreferrer">
+                                        מאמר מורחב | פירוק שותפות עסקית
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    כיצד מתייחס המשפט העברי לסכסוכים ופירוק של שותפויות? מנגנוני חלוקה שווה ("גוד או אגוד").
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/גוד" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/my-rabbinic-law-site/גוד" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 11: היזק שאינו ניכר -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="נזקי שכנים" data-aos="fade-up" data-aos-delay="100">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="נזקי שכנים" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="140">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://www.inss.org.il/he/wp-content/uploads/sites/2/2020/04/2020-03-15T143845Z_1357055451_RC2EKF920XMS_RTRMADP_3_HEALTH-CORONAVIRUS-ISRAEL.jpg" alt="בירור הלכה: חובת תשלומי מזיק בהדבקת מחלה" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">היזק שאינו ניכר</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">נזקי שכנים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">היזק שאינו ניכר</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">בירור הלכה מורחב | דיני ממונות ונזיקין</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">חקירה מקיפה ביסוד אדם מועד לעולם, גדר היזק שאינו ניכר וקנס חכמים, חילוק בין מזיד לשוגג.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> בירור הלכה</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/היזק-שאינו-ניכר" target="_blank" rel="noopener noreferrer">
+                                        בירור הלכה מורחב | דיני ממונות ונזיקין
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    חקירה מקיפה ביסוד אדם מועד לעולם, גדר היזק שאינו ניכר וקנס חכמים, חילוק בין מזיד לשוגג.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/היזק-שאינו-ניכר" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/היזק-שאינו-ניכר" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 12: נזקי שכנים -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="נזקי שכנים" data-aos="fade-up" data-aos-delay="200">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="נזקי שכנים" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="180">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://images.unsplash.com/photo-1780445333331-32049679a0be?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="דין חזקה לנזקין" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">נזקי שכנים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">נזקי שכנים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">חזקת נזיקין</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">שכן שפתח פתח חדש בבניין. האם השכנים רשאים לחייב אותו לאטום?</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">להלן יתבארו חילוקי הדינים בחזקת נזיקין לפי פסיקות חז"ל והשולחן ערוך.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> דיני שכנים</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים1" target="_blank" rel="noopener noreferrer">
+                                        שכן שפתח פתח חדש בבניין. האם השכנים רשאים לחייב אותו לאטום?
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    להלן יתבארו חילוקי הדינים בחזקת נזיקין לפי פסיקות חז"ל והשולחן ערוך.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/נזקישכנים1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 13: ביטול צימר (מכת מדינה) -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="מקח וממכר" data-aos="fade-up" data-aos-delay="300">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="מקח וממכר" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="100">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://www.tzimer360.co.il/uploads/C4747/ComplexImages/73f0eb42de7e436eb12644c863e1f11d.webp" alt="ביטול עסקת שכירות צימר" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">מקח וממכר</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">מקח וממכר</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">שכירות וחוזים</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">טענת מכת מדינה: בעיר אשר אינה נחשבת לאזור סכנה</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">דיון הלכתי מעמיק בתוקפן של טענות ביטול חוזה שכירות בעת חירום ומצבים חריגים.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> דיון הלכתי</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ביטולצימר" target="_blank" rel="noopener noreferrer">
+                                        טענת מכת מדינה: בעיר אשר אינה נחשבת לאזור סכנה
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    דיון הלכתי מעמיק בתוקפן של טענות ביטול חוזה שכירות בעת חירום ומצבים חריגים.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ביטולצימר" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ביטולצימר" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- מאמר 14: ליקויי בנייה -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="נזקי שכנים" data-aos="fade-up" data-aos-delay="100">
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="נזקי שכנים" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="140">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://pics.paypal.com/00/p/ZjI4ZGIwMzEtZDBlYy00ZDRhLWJmY2YtOGYzYjc4NGVlMTdm/image_3.PNG" alt="תביעת ליקויי בנייה בדירה" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">נזקי שכנים</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">נזקי שכנים</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">ליקויי בנייה</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">אפילו אם יוצג בפנינו חלון סדוק שהמוכר התחייב לתקנו...</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">עדיין יכול המוכר לטעון בטענת "ברי" כי תיקן את החלון והסדק אירע לאחר מכן.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> טענת ברי</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ליקויבנייה" target="_blank" rel="noopener noreferrer">
+                                        אפילו אם יוצג בפנינו חלון סדוק שהמוכר התחייב לתקנו...
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    עדיין יכול המוכר לטעון בטענת "ברי" כי תיקן את החלון והסדק אירע לאחר מכן.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ליקויבנייה" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/ליקויבנייה" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
-                    <!-- מאמר 15: חוות דעת הלכתית -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="מקח וממכר" data-aos="fade-up" data-aos-delay="200">
+                    <!-- מאמר 15: חוות דעת הלכתית - דיני מום במקח -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="מקח וממכר" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="180">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
                                 <img src="https://images.unsplash.com/photo-1793143765092-dd507da9bffe?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="חוות דעת הלכתית" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">הלכות מכירה</span>
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">מקח וממכר</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">הלכות מכירה</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">חוות דעת הלכתית | דיני מום במקח</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">דין זה של חזרת המקח עקב המום שיש בו, הינו דווקא באופן שלאחר שידע במום יותר לא השתמש בו הלוקח.</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> חוות דעת</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/חוות-דעת-מוםבמקח" target="_blank" rel="noopener noreferrer">
+                                        חוות דעת הלכתית | דיני מום במקח
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    דין זה של חזרת המקח עקב המום שיש בו, הינו דווקא באופן שלאחר שידע במום יותר לא השתמש בו הלוקח.
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/חוות-דעת-מוםבמקח" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/חוות-דעת-מוםבמקח" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
-                     <!-- מאמר 16: קנייני בעלי חיים -->
-                    <article class="article-card card-hover-effect group bg-[#111] border border-white/10 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between" data-category="מקח וממכר" data-aos="fade-up" data-aos-delay="200">
+                    <!-- מאמר 16: קנייני בעלי חיים -->
+                    <article class="article-card luxury-surface rounded-2xl overflow-hidden flex flex-col justify-between group" data-category="מקח וממכר" data-section="חושן משפט" data-aos="fade-up" data-aos-delay="100">
                         <div>
-                            <div class="h-48 md:h-52 overflow-hidden relative">
-                                <div class="absolute inset-0 bg-[#d4af37]/10 group-hover:bg-transparent transition-colors z-10" aria-hidden="true"></div>
-                                <img src="https://images.unsplash.com/photo-1780445333331-32049679a0be?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="חוות דעת הלכתית" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                                <span class="absolute top-3 right-3 md:top-4 md:right-4 bg-[#d4af37] text-black text-[10px] md:text-xs font-bold px-3 py-1 rounded-full z-20">הלכות קניין</span>
+                            <div class="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-elevated">
+                                <img src="https://images.unsplash.com/photo-1780445333331-32049679a0be?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="חוות דעת הלכתית - קנייני בעלי חיים" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-card via-obsidian-card/25 to-transparent" aria-hidden="true"></div>
+                                <span class="article-badge absolute top-3 right-3 gold-btn text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full">מקח וממכר</span>
+                                <span class="article-section absolute bottom-3 left-3 bg-obsidian/85 backdrop-blur-md border border-white/10 text-white/85 text-[11px] font-semibold px-2.5 py-1 rounded-full">הלכות קניין</span>
                             </div>
-                            <div class="p-5 md:p-6">
-                                <h2 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-[#d4af37] transition-colors leading-snug">קניין בעלי חיים – ארנבים משוטטים</h2>
-                                <p class="text-white/60 text-xs md:text-sm mb-4 line-clamp-3">מה הדין כאשר יישנו ספק בפעולת הקניין ומתי אומרים "המוציא מחבירו עליו הראיה".</p>
+                            <div class="p-5 sm:p-6">
+                                <div class="flex flex-wrap items-center gap-2.5 text-xs text-white/50 mb-2.5">
+                                    <span class="inline-flex items-center gap-1.5"><i class="fas fa-user-tie text-gold"></i> הרב אלדר לוי</span>
+                                    <span>•</span>
+                                    <span class="inline-flex items-center gap-1.5"><i class="far fa-clock text-gold"></i> דיני קניין</span>
+                                </div>
+                                <h2 class="card-title font-bold text-white mb-2.5 group-hover:text-gold transition-colors">
+                                    <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/קניינים-בעליחיים" target="_blank" rel="noopener noreferrer">
+                                        קניין בעלי חיים – ארנבים משוטטים
+                                    </a>
+                                </h2>
+                                <p class="text-white/65 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                                    מה הדין כאשר יישנו ספק בפעולת הקניין ומתי אומרים "המוציא מחבירו עליו הראיה".
+                                </p>
                             </div>
                         </div>
-                        <div class="px-5 pb-5 md:px-6 md:pb-6 pt-0 mt-auto">
-                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/קניינים-בעליחיים" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[#d4af37] font-bold text-xs md:text-sm hover:gap-2 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded w-fit">
-                                קרא את המאמר המלא 
-                                <svg class="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        <div class="px-5 sm:px-6 py-3.5 sm:py-4 border-t border-white/10 bg-white/[0.015] flex items-center justify-between gap-3">
+                            <a href="https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/קניינים-בעליחיים" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-gold-light font-bold text-xs sm:text-sm transition-colors min-h-[40px]">
+                                <span>לקריאת המאמר המלא</span>
+                                <i class="fas fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
+                            <button type="button" aria-label="העתק קישור למאמר" class="share-btn w-10 h-10 rounded-full border border-white/10 hover:border-gold/40 bg-white/[0.03] text-white/65 hover:text-gold flex items-center justify-center transition-colors shrink-0" title="העתק קישור למאמר">
+                                <i class="fas fa-share-nodes text-xs"></i>
+                            </button>
                         </div>
                     </article>
 
@@ -894,7 +1055,7 @@
                     </div>
                     <h3 class="text-base sm:text-lg font-bold text-white mb-2">לא נמצאו מאמרים התואמים לחיפוש</h3>
                     <p class="text-white/60 text-xs sm:text-sm mb-6">ניתן לנסות מילת חיפוש אחרת או לאפס את הסינון כדי לצפות בכל המאמרים הזמינים.</p>
-                    <button type="button" id="resetFiltersBtn" class="gold-btn px-6 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all">
+                    <button type="button" id="resetFiltersBtn" class="gold-btn px-6 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all min-h-[42px]">
                         הצג את כל המאמרים
                     </button>
                 </div>
@@ -907,13 +1068,13 @@
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-10 sm:mb-12" data-aos="fade-up">
                     <span class="text-gold text-xs font-extrabold tracking-wider uppercase">מענה לשאלות מרכזיות</span>
-                    <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">שאלות <span class="gold-text-shine">נפוצות</span></h2>
+                    <h2 class="section-title font-black text-white mt-2">שאלות <span class="gold-text-shine">נפוצות</span></h2>
                     <div class="w-16 h-1 gold-btn mx-auto mt-4 rounded-full" aria-hidden="true"></div>
                 </div>
 
                 <div class="space-y-4" data-aos="fade-up">
                     <details class="luxury-surface rounded-2xl p-5 sm:p-6 group" open>
-                        <summary class="flex items-center justify-between gap-4 font-bold text-sm sm:text-lg text-white cursor-pointer list-none">
+                        <summary class="flex items-center justify-between gap-4 font-bold text-sm sm:text-lg text-white cursor-pointer list-none min-h-[44px]">
                             <span>מה ההבדל בין עורך דין לטוען רבני?</span>
                             <span class="w-8 h-8 rounded-full border border-gold/30 text-gold flex items-center justify-center shrink-0 transition-transform duration-300 group-open:rotate-180">
                                 <i class="fas fa-chevron-down text-xs"></i>
@@ -925,7 +1086,7 @@
                     </details>
 
                     <details class="luxury-surface rounded-2xl p-5 sm:p-6 group">
-                        <summary class="flex items-center justify-between gap-4 font-bold text-sm sm:text-lg text-white cursor-pointer list-none">
+                        <summary class="flex items-center justify-between gap-4 font-bold text-sm sm:text-lg text-white cursor-pointer list-none min-h-[44px]">
                             <span>מתי נכון לפנות לייעוץ משפטי אצל טוען רבני?</span>
                             <span class="w-8 h-8 rounded-full border border-gold/30 text-gold flex items-center justify-center shrink-0 transition-transform duration-300 group-open:rotate-180">
                                 <i class="fas fa-chevron-down text-xs"></i>
@@ -944,7 +1105,7 @@
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10" data-aos="fade-up">
                     <span class="text-gold text-xs font-extrabold tracking-wider uppercase">דיסקרטיות מלאה וליווי אישי</span>
-                    <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-3">פנייה וקביעת <span class="gold-text-shine">פגישת ייעוץ</span></h2>
+                    <h2 class="section-title font-black text-white mt-2 mb-3">פנייה וקביעת <span class="gold-text-shine">פגישת ייעוץ</span></h2>
                     <p class="text-white/70 text-xs sm:text-base leading-relaxed">
                         לתיאום פגישה מקצועית, מענה לשאלות או ייעוץ משפטי-הלכתי ישיר מול משרד הרב אלדר לוי.
                     </p>
@@ -955,18 +1116,18 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                             <div>
                                 <label for="fullName" class="block text-white text-xs sm:text-sm font-bold mb-2">שם מלא <span class="text-gold">*</span></label>
-                                <input type="text" id="fullName" name="name" required placeholder="הכנס שם מלא" class="w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-white/40 focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all">
+                                <input type="text" id="fullName" name="name" required placeholder="הכנס שם מלא" class="w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-white/40 focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all min-h-[44px]">
                             </div>
 
                             <div>
                                 <label for="phone" class="block text-white text-xs sm:text-sm font-bold mb-2">טלפון ליצירת קשר <span class="text-gold">*</span></label>
-                                <input type="tel" id="phone" name="phone" required placeholder="050-0000000" dir="ltr" class="text-right w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-white/40 focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all">
+                                <input type="tel" id="phone" name="phone" required placeholder="050-0000000" dir="ltr" class="text-right w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-white/40 focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all min-h-[44px]">
                             </div>
                         </div>
 
                         <div>
                             <label for="subject" class="block text-white text-xs sm:text-sm font-bold mb-2">נושא הפנייה</label>
-                            <select id="subject" name="subject" class="w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all">
+                            <select id="subject" name="subject" class="w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all min-h-[44px]">
                                 <option value="דיני משפחה וגירושין">דיני משפחה וגירושין</option>
                                 <option value="בוררות עסקית ודיני ממונות">בוררות עסקית ודיני ממונות</option>
                                 <option value="הסכמים וצוואות">הסכמים וצוואות</option>
@@ -980,7 +1141,7 @@
                             <textarea id="message" name="message" rows="4" required placeholder="תאר בקצרה את נושא הפנייה..." class="w-full bg-obsidian-elevated border border-white/15 rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-white/40 focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none transition-all"></textarea>
                         </div>
 
-                        <button id="submitBtn" type="submit" class="gold-btn w-full py-3.5 sm:py-4 rounded-xl text-sm sm:text-lg font-extrabold flex items-center justify-center gap-2.5 transition-all">
+                        <button id="submitBtn" type="submit" class="gold-btn w-full py-3.5 sm:py-4 rounded-xl text-sm sm:text-lg font-extrabold flex items-center justify-center gap-2.5 transition-all min-h-[48px]">
                             <span>שליחת פנייה דיסקרטית</span>
                             <i class="fas fa-paper-plane text-xs sm:text-sm"></i>
                         </button>
@@ -1065,15 +1226,12 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // Preloader
-            setTimeout(() => document.body.classList.add('loaded'), 250);
+            setTimeout(() => document.body.classList.add('loaded'), 220);
 
-            // AOS Animations
             if (typeof AOS !== 'undefined') {
-                AOS.init({ duration: 650, once: true, offset: 40 });
+                AOS.init({ duration: 600, once: true, offset: 30 });
             }
 
-            // Scroll Progress Bar
             const progressBar = document.getElementById('scroll-progress-bar');
             window.addEventListener('scroll', () => {
                 const scrollTop = window.scrollY;
@@ -1082,7 +1240,6 @@
                 if (progressBar) progressBar.style.width = `${pct}%`;
             }, { passive: true });
 
-            // Toast Helper
             const toast = document.getElementById('toast');
             const toastMessage = document.getElementById('toastMessage');
             let toastTimer;
@@ -1099,27 +1256,77 @@
                 }, 2600);
             }
 
-            // Share / Copy Link Buttons
-            document.querySelectorAll('.share-btn').forEach(btn => {
-                btn.addEventListener('click', async () => {
-                    const url = btn.getAttribute('data-share-url');
-                    const title = btn.getAttribute('data-share-title') || document.title;
-                    if (navigator.share) {
+            function bindShareButtons() {
+                document.querySelectorAll('.share-btn').forEach(btn => {
+                    if (btn.dataset.shareBound) return;
+                    btn.dataset.shareBound = 'true';
+
+                    btn.addEventListener('click', async () => {
+                        const card = btn.closest('.article-card');
+                        const linkEl = card?.querySelector('h2 a') || card?.querySelector('a[href]');
+                        const url = btn.getAttribute('data-share-url') || linkEl?.href || window.location.href;
+                        const title = btn.getAttribute('data-share-title') || card?.querySelector('h2')?.innerText.trim() || document.title;
+
+                        if (navigator.share) {
+                            try {
+                                await navigator.share({ title, url });
+                                return;
+                            } catch (_) {}
+                        }
                         try {
-                            await navigator.share({ title, url });
-                            return;
-                        } catch (_) {}
+                            await navigator.clipboard.writeText(url);
+                            showToast('קישור למאמר הועתק ללוח');
+                        } catch (_) {
+                            showToast('לא ניתן להעתיק קישור אוטומטית');
+                        }
+                    });
+                });
+            }
+
+            function syncArticlesCatalog() {
+                const cards = Array.from(document.querySelectorAll('#articlesGrid .article-card'));
+                const totalEl = document.getElementById('totalArticlesCount');
+                if (totalEl) totalEl.textContent = String(cards.length);
+
+                const listItems = [];
+
+                cards.forEach((card, index) => {
+                    const category = (card.getAttribute('data-category') || '').trim();
+                    const badge = card.querySelector('.article-badge');
+                    if (badge && category) {
+                        badge.textContent = category;
                     }
-                    try {
-                        await navigator.clipboard.writeText(url);
-                        showToast('קישור למאמר הועתק ללוח');
-                    } catch (_) {
-                        showToast('לא ניתן להעתיק קישור אוטומטית');
+
+                    const titleLink = card.querySelector('h2 a');
+                    const fallbackLink = card.querySelector('a[href]');
+                    const url = titleLink?.href || fallbackLink?.href || '';
+                    const name = (titleLink?.textContent || card.querySelector('h2')?.textContent || '').trim();
+
+                    if (url && name) {
+                        listItems.push({
+                            "@type": "ListItem",
+                            "position": index + 1,
+                            "url": url,
+                            "name": name
+                        });
                     }
                 });
-            });
 
-            // Mobile Menu
+                const schemaScript = document.getElementById('dynamic-schema');
+                if (schemaScript) {
+                    try {
+                        const parsed = JSON.parse(schemaScript.textContent);
+                        const collectionNode = parsed['@graph']?.find(item => item['@type'] === 'CollectionPage');
+                        if (collectionNode && collectionNode.mainEntity) {
+                            collectionNode.mainEntity.itemListElement = listItems;
+                            schemaScript.textContent = JSON.stringify(parsed, null, 2);
+                        }
+                    } catch (_) {}
+                }
+
+                bindShareButtons();
+            }
+
             const mobileMenuBtn = document.getElementById('mobileMenuBtn');
             const closeMenuBtn = document.getElementById('closeMenuBtn');
             const mobileMenu = document.getElementById('mobileMenu');
@@ -1137,19 +1344,19 @@
             closeMenuBtn?.addEventListener('click', () => setMenuState(false));
             mobileLinks.forEach(link => link.addEventListener('click', () => setMenuState(false)));
 
-            // Search & Filter
             const searchInput = document.getElementById('searchInput');
             const clearSearchBtn = document.getElementById('clearSearchBtn');
             const filterBtns = document.querySelectorAll('.filter-btn');
-            const articleCards = document.querySelectorAll('.article-card');
             const noResults = document.getElementById('noResults');
             const resultsCount = document.getElementById('resultsCount');
             const activeFilterLabel = document.querySelector('#activeFilterLabel span');
             const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+            const articlesGrid = document.getElementById('articlesGrid');
 
             let selectedCategory = 'all';
 
             function applyFilters() {
+                const cards = Array.from(document.querySelectorAll('#articlesGrid .article-card'));
                 const query = (searchInput?.value || '').trim().toLowerCase();
                 let visible = 0;
 
@@ -1158,9 +1365,10 @@
                     activeFilterLabel.textContent = selectedCategory === 'all' ? 'הכל' : selectedCategory;
                 }
 
-                articleCards.forEach(card => {
-                    const cardCat = card.getAttribute('data-category') || '';
-                    const cardText = card.innerText.toLowerCase();
+                cards.forEach(card => {
+                    const cardCat = (card.getAttribute('data-category') || '').trim();
+                    const cardSection = (card.getAttribute('data-section') || '').trim();
+                    const cardText = `${card.innerText} ${cardCat} ${cardSection}`.toLowerCase();
                     const catOk = selectedCategory === 'all' || cardCat === selectedCategory;
                     const textOk = query === '' || cardText.includes(query);
 
@@ -1176,6 +1384,17 @@
                 noResults?.classList.toggle('hidden', visible > 0);
             }
 
+            syncArticlesCatalog();
+            applyFilters();
+
+            if (articlesGrid && typeof MutationObserver !== 'undefined') {
+                const observer = new MutationObserver(() => {
+                    syncArticlesCatalog();
+                    applyFilters();
+                });
+                observer.observe(articlesGrid, { childList: true, subtree: true });
+            }
+
             searchInput?.addEventListener('input', applyFilters);
 
             clearSearchBtn?.addEventListener('click', () => {
@@ -1189,7 +1408,7 @@
                 btn.addEventListener('click', () => {
                     filterBtns.forEach(b => b.classList.remove('active'));
                     btn.classList.add('active');
-                    selectedCategory = btn.getAttribute('data-filter') || 'all';
+                    selectedCategory = (btn.getAttribute('data-filter') || 'all').trim();
                     applyFilters();
                 });
             });
@@ -1201,7 +1420,6 @@
                 applyFilters();
             });
 
-            // Form Submission Feedback
             const contactForm = document.getElementById('contactForm');
             const submitBtn = document.getElementById('submitBtn');
             contactForm?.addEventListener('submit', () => {
