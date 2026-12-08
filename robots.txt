@@ -1,0 +1,4 @@
+User-agent: https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml](https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml
+Allow: /
+
+Sitemap: https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml
