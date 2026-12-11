@@ -1,4 +1,24 @@
-User-agent: https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml](https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml
+User-agent: *
 Allow: /
 
+# הרשאה מפורשת לזחלני בינה מלאכותית (AI Search / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# הפניה למפת האתר
 Sitemap: https://my-rabbinic-website.github.io/ELDAR-LEVI-OFIC2/sitemap.xml
