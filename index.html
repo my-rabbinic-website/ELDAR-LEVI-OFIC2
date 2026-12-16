@@ -235,7 +235,15 @@
               }
             }
           ],
-          "geoRadius": "80000"
+          "areaServed": [
+            {
+              "@type": "GeoCircle",
+              "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 31.416667,
+                "longitude": 34.583333
+              },
+              "geoRadius": "80000"
             },
             { "@type": "Country", "name": "ישראל" },
             { "@type": "City", "name": "נתיבות" },
@@ -293,7 +301,7 @@
               "opens": "08:00",
               "closes": "13:00"
             }
-          ],,
+          ],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "שירותי ייצוג בדיני משפחה, טוען רבני ובוררות",
@@ -623,8 +631,8 @@
         }
     </style>
 </head>
-<body class="bg-mesh relative overflow-x-hidden pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]">
-   
+<body class="bg-mesh relative overflow-x-hidden pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]">  
+  
     <!-- Scroll Progress Bar -->
     <div class="fixed top-0 left-0 w-full h-1 bg-dark/80 z-[100]" aria-hidden="true">
         <div id="scroll-progress-bar" class="h-full gold-gradient w-0 transition-all duration-150"></div>
